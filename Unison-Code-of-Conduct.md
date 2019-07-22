@@ -26,4 +26,4 @@ Instances of abusive, harassing, threatening, or otherwise unacceptable behavior
 
 ## Acknowledgements
 
-This Code of Conduct is adapted from [The Elm Code of Conduct](https://github.com/elm-community/discussions/blob/master/code-of-conduct.md)
+This Code of Conduct is adapted from [the Elm Code of Conduct](https://github.com/elm-community/discussions/blob/master/code-of-conduct.md).
