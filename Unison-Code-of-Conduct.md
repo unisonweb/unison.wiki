@@ -1,4 +1,4 @@
-**TL/DR: ** just be nice.
+**TL/DR:** just be nice.
 
 Unison community spaces are welcoming environments where everyone can seek help and discussion on any Unison-related topic. To ensure that our community remains as friendly as possible, this Code of Conduct documents our rules, values, and expectations.
 
