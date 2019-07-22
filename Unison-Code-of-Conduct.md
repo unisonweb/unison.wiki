@@ -22,7 +22,7 @@ Sometimes misunderstandings and conflicts are inevitable, but resist the urge to
 We are committed to making participation in this community a harassment-free experience for everyone. As such, moderators reserve the right to remove, edit, or reject comments and other assets that are not aligned to this Code of Conduct, or to ban temporarily or permanently, with or without warning, any participant for behaviors that they deem inappropriate, threatening, offensive, or harmful.
 
 ## Reporting issues
-Instances of abusive, harassing, threatening, or otherwise unacceptable behavior may be reported by contacting the community admin team as found [here](tbd). Moderators are committed to maintaining confidentiality with regard to the reporter of an incident.
+Instances of abusive, harassing, threatening, or otherwise unacceptable behavior may be reported by contacting the community admin team as found [here](admins). Moderators are committed to maintaining confidentiality with regard to the reporter of an incident.
 
 ## Acknowledgements
 
