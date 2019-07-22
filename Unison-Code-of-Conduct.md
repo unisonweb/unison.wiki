@@ -26,6 +26,4 @@ Instances of abusive, harassing, threatening, or otherwise unacceptable behavior
 
 ## Acknowledgements
 
-This Code of Conduct is adapted from:
-- [The Contributor Covenant](https://github.com/ContributorCovenant/contributor_covenant)
-- [Go Code of Conduct](https://golang.org/conduct)
+This Code of Conduct is adapted from [The Elm Code of Conduct](https://github.com/elm-community/discussions/blob/master/code-of-conduct.md)
