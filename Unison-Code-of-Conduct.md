@@ -19,7 +19,7 @@ Everyone can make a valuable contribution to this community. We may not always a
 
 Sometimes misunderstandings and conflicts are inevitable, but resist the urge to be defensive or assign blame. Try not to take offense where no offense was intended. Give people the benefit of the doubt. Even if the intent was to provoke, do not rise to it.
 
-We are committed to making participation in this community a harassment-free experience for everyone. As such, moderators reserve the right to remove, edit, or reject comments and other assets that are not aligned to this Code of Conduct, or to ban temporarily or permanently, with or without warning, any participant for behaviors that they deem inappropriate, threatening, offensive, or harmful.
+We are committed to making participation in this community a harassment-free experience for everyone. As such, moderators reserve the right to remove, or reject comments and other assets that are not aligned to this Code of Conduct, or to ban temporarily or permanently, with or without warning, any participant for behaviors that they deem inappropriate, threatening, offensive, or harmful.
 
 ## Reporting issues
 Instances of abusive, harassing, threatening, or otherwise unacceptable behavior may be reported by contacting the community admin team as found [here](admins). Moderators are committed to maintaining confidentiality with regard to the reporter of an incident.
