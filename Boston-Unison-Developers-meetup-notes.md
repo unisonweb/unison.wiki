@@ -15,7 +15,7 @@ Notes from the meeting:
 Next we talked about architecture. A couple options considered:
 
 * A totally standalone JS (or Elm, Purescript, GHCJS..) front-end, which reads the Unison codebase format. All the logic for rendering code and the namespace tree is done client side, no server hosting needed. I'll call this the "standalone code browser" option.
-* A Haskell server which could handle codebase browser services for any Unison codebase you want to point it at, but could also function like Hackage, providing ecosystem-wide search and querying. I'll call this the "Hackage for Unison" option.
+* A Haskell server which could handle codebase browser services for any Unison codebase you want to point it at, but could also function like Hackage, providing ecosystem-wide search and querying. I'll call this the "Unison ecosystem explorer" option.
 
 Both these options sound good for different reasons and have different tradeoffs, so we eventually decided it's cool if both proceed in parallel, based on what folks are interested in working on:
 
@@ -23,7 +23,7 @@ Both these options sound good for different reasons and have different tradeoffs
   * https://github.com/unisonweb/elm-browser
   * https://github.com/hkailahi/unison-purescript-browser
   * Aside: no one was sure the best approach for front-end development. All the options seem to have different tradeoffs. Okay to explore multiple options in parallel as long as there's interest, people are having fun, and learning.
-* Ian was more excited about the "Hackage for Unison" idea. Positives of this are we could continue using Haskell to do any heavy lifting, and we get to directly use existing Haskell code already written in the Unison ucm codebase. A downside is it requires running this Haskell server, so it's less ideal for supporting local development, and for things like the gist use case: "Hey, check out this otherwise unpublished code I wrote, `<link>`". It also seems like this Haskell server could be a bottleneck.
+* Ian was more excited about the "Unison ecosystem explorer" idea. Positives of this are we could continue using Haskell to do any heavy lifting, and we get to directly use existing Haskell code already written in the Unison ucm codebase. A downside is it requires running this Haskell server, so it's less ideal for supporting local development, and for things like the gist use case: "Hey, check out this otherwise unpublished code I wrote, `<link>`". It also seems like this Haskell server could be a bottleneck.
   * However, even though I think having a minimal client-only code browser is a win, I am particularly excited about possibility of having ecosystem-wide "Hoogle for Unison".
 
 Meta: Meeting went way long (we wrapped up like 1030) and was kinda disorganized. This was maybe okay for a first meeting, but if we wanna make it a regular thing (💯), Mitchell suggested timeboxing the meetings, like 5-7pm. That seems like a good idea, more sustainable for everyone. And I think we can be more organized about things.
