@@ -175,20 +175,6 @@ The thing I wanted to do was change the `io.Mode` type so that it's a `unique` t
 unique type Mode = Read | Write | Append | ReadWrite
 ```
 
-```ucm
-
-  I found and typechecked these definitions in scratch.u. If you
-  do an `add` or `update`, here's how your codebase would
-  change:
-  
-    ⍟ These new definitions are ok to `add`:
-    
-      unique type Mode
-   
-  Now evaluating any watch expressions (lines starting with
-  `>`)... Ctrl+C cancels.
-
-```
 Then I tab to the Unison Codebase manager and `update`:
 
 ```ucm
@@ -199,6 +185,8 @@ Then I tab to the Unison Codebase manager and `update`:
     unique type Mode
 
 ```
+
+I then ask Unison what I need to do next:
 
 ```ucm
 .runar.work.io> todo
@@ -215,9 +203,9 @@ Then I tab to the Unison Codebase manager and `update`:
   1. ability IO
   2. openFile : FilePath -> .base.io.Mode ->{IO} Handle
   
-  
 
 ```
+
 Looks like there are 41 transitive dependents and the first thing to update is the `IO` type. Specifically its `openFile` constructor, and the corresponding smart constructor.
 
 I can edit the `IO` type with `edit IO`. Everything in here has `.base.io.Mode` instead of my new `.runar.work.io.Mode` since this is the old `IO` type. I simply remove `.base.io` everywhere in the text.
@@ -264,22 +252,7 @@ ability IO where
   putText_ : Handle -> .base.Text ->{IO} .base.Either Error ()
 ```
 
-```ucm
-
-  I found and typechecked these definitions in scratch.u. If you
-  do an `add` or `update`, here's how your codebase would
-  change:
-  
-    ⍟ These new definitions will replace existing ones of the
-      same name and are ok to `update`:
-    
-      ability IO
-   
-  Now evaluating any watch expressions (lines starting with
-  `>`)... Ctrl+C cancels.
-
-```
-And `update`:
+Tab back to UCM and `update`:
 
 ```ucm
 .runar.work.io> update
@@ -377,9 +350,10 @@ And `update`:
   
 
 ```
+
 Now I have 40 transitive dependents left to upgrade. The things I need to work on next (my "edit frontier") are all the derived `IO` operations and smart constructors.
 
-Now, `edit 1-40` opens my entire edit frontier in my editor. At this point I simply remove `.base.io` from the whole file and save it.
+Now, typing `edit 1-40` into UCM opens my entire edit frontier in my editor. Then I simply remove `.base.io` from the whole file and save it.
 
 ```unison
 accept : Socket ->{IO} Socket
@@ -531,75 +505,6 @@ systemTime : '{IO} EpochTime
 systemTime _ = rethrow IO.systemTime_
 ```
 
-```ucm
-
-  I found and typechecked these definitions in scratch.u. If you
-  do an `add` or `update`, here's how your codebase would
-  change:
-  
-    ⍟ These new definitions will replace existing ones of the
-      same name and are ok to `update`:
-    
-      accept                : Socket ->{IO} Socket
-      bracket               : '{IO} a
-                              -> (a ->{IO} b)
-                              -> (a ->{IO} c)
-                              ->{IO} c
-      clientSocket          : HostName
-                              -> ServiceName
-                              ->{IO} Socket
-      closeFile             : Handle ->{IO} ()
-      closeSocket           : Socket ->{IO} ()
-      createDirectory       : FilePath ->{IO} ()
-      delay                 : .base.Nat ->{IO} ()
-      directoryContents     : FilePath ->{IO} [FilePath]
-      fileExists            : FilePath ->{IO} .base.Boolean
-      fork                  : '{IO} a ->{IO} ThreadId
-      getBuffering          : Handle
-                              ->{IO} .base.Optional BufferMode
-      getCurrentDirectory   : '{IO} FilePath
-      getFileSize           : FilePath ->{IO} .base.Nat
-      getFileTimestamp      : FilePath ->{IO} EpochTime
-      getLine               : Handle ->{IO} .base.Text
-      getTemporaryDirectory : '{IO} FilePath
-      getText               : Handle ->{IO} .base.Text
-      isDirectory           : FilePath ->{IO} .base.Boolean
-      isFileEOF             : Handle ->{IO} .base.Boolean
-      isFileOpen            : Handle ->{IO} .base.Boolean
-      isSeekable            : Handle ->{IO} .base.Boolean
-      kill                  : ThreadId ->{IO} ()
-      listen                : Socket ->{IO} ()
-      openFile              : FilePath -> Mode ->{IO} Handle
-      position              : Handle ->{IO} .base.Int
-      printLine             : .base.Text ->{IO} ()
-      putText               : Handle -> .base.Text ->{IO} ()
-      readLine              : '{IO} .base.Text
-      receive               : Socket
-                              -> .base.Nat
-                              ->{IO} .base.Optional .base.Bytes
-      removeDirectory       : FilePath ->{IO} ()
-      removeFile            : FilePath ->{IO} ()
-      renameDirectory       : FilePath -> FilePath ->{IO} ()
-      renameFile            : FilePath -> FilePath ->{IO} ()
-      rethrow               : .base.Either Error a ->{IO} a
-      seek                  : Handle
-                              -> SeekMode
-                              -> .base.Int
-                              ->{IO} ()
-      send                  : Socket -> .base.Bytes ->{IO} ()
-      serverSocket          : .base.Optional HostName
-                              -> ServiceName
-                              ->{IO} Socket
-      setBuffering          : Handle
-                              -> .base.Optional BufferMode
-                              ->{IO} ()
-      setCurrentDirectory   : FilePath ->{IO} ()
-      systemTime            : '{IO} EpochTime
-   
-  Now evaluating any watch expressions (lines starting with
-  `>`)... Ctrl+C cancels.
-
-```
 Then I tab back to UCM and `update`:
 
 ```ucm
@@ -668,6 +573,7 @@ Then I tab back to UCM and `update`:
   No conflicts or edits in progress.
 
 ```
+
 And we're done! Unison made the update to `IO`, and also created a patch which can be applied to upgrade any code that uses `IO`:
 
 ```ucm
