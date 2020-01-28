@@ -1,1 +1,0 @@
-By the way, this page is an executable Unison transcript created in the Unison Codebase Manager. See http://unisonweb.org
