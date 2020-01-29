@@ -6,4 +6,4 @@ You can check the [unison-language](https://github.com/topics/unison-language) a
 
 * @francisdb has worked on a basic json lib at <https://github.com/francisdb/unison-json> but this needs to be updated and adjusted to use the unison repo format instead of source.
 
-* @Nipsuli is working a simple HTTP library at <https://github.com/Nipsuli/unisonhttp>.
+* @Nipsuli is working on a simple HTTP library at <https://github.com/Nipsuli/unisonhttp>.
