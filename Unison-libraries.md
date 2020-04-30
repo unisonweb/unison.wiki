@@ -1,11 +1,13 @@
 You can check the [unison-language](https://github.com/topics/unison-language) and [unison](https://github.com/topics/unison) topics on github
 
-# Parsing
+* [unison-parsers](https://github.com/zenhack/unison-parsers) by @zenhack: A parser combinators library which also comes with a WIP json parser, and basic character functionality (isSpace, toUpper, etc).
 
-* @zenhack is working on a parser combinators library at <https://github.com/zenhack/unison-parsers> which also comes with a WIP json parser, and basic character functionality (isSpace, toUpper, etc).
+* [unison-json](https://github.com/francisdb/unison-json) by @francisdb: Simple json ast/parser/formatter
 
-* @francisdb has worked on a basic json lib at <https://github.com/francisdb/unison-json> but this needs to be updated and adjusted to use the unison repo format instead of source.
+* [unisonhttp](https://github.com/Nipsuli/unisonhttp) by @Nipsuli: A simple HTTP library.
 
-* @Nipsuli is working on a simple HTTP library at <https://github.com/Nipsuli/unisonhttp>.
+* [unison-nonempty](https://github.com/dariooddenino/unison-nonempty) by @dariooddenino: A simple NonEmpty list data structure.
 
-* A simple NonEmpty list data structure at <https://github.com/dariooddenino/unison-nonempty>.
+* [unison-utils](https://github.com/Nipsuli/unison-utils) by @Nipsuli: Some simple unison text util functions 
+
+* [unisonlibraries](https://github.com/runarorama/unisonlibraries) by @runarorama: A collection of Unison functions and data types not (yet) included in the .base library. 
